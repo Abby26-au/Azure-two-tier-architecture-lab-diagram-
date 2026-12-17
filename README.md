@@ -30,4 +30,4 @@ User → Internet → Public IP → Web Server → (private) → Database Server
 - [Editable diagram (draw.io)](Azure_Two_Tier_Architecture.drawio)
 
 ## ⏭️ Build
-This design was deployed on Microsoft Azure. See the build lab: [azure-two-tier-build-lab](https://github.com/Abby26-au/azure-two-tier-build-lab)
+This is my original design. The version I built uses different names, IP ranges and region. See the build lab: [azure-two-tier-build-lab](https://github.com/Abby26-au/azure-two-tier-build-lab)
